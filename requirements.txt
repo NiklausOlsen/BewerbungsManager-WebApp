@@ -1,14 +1,24 @@
 # BewerbungsManager Web-App Dependencies
-Flask==3.0.0
+Flask==3.1.3
 Flask-SQLAlchemy==3.1.1
 Flask-Login==0.6.3
 SQLAlchemy==2.0.23
-python-dotenv==1.0.0
+python-dotenv==1.2.4
 WTForms==3.1.1
 Flask-WTF==1.2.1
 email-validator==2.1.0
-Jinja2==3.1.2
+Jinja2==3.1.6
 MarkupSafe==2.1.3
 python-docx==1.1.0
 reportlab==4.0.7
-Werkzeug==3.0.1
+Werkzeug==3.1.9
+
+# Indirect dependencies pinned to versions without known CVEs (2026-12)
+# Pillow via reportlab, lxml via python-docx, dnspython/idna via email-validator
+Pillow==13.0.0
+lxml==6.2.1
+dnspython==2.9.2
+idna==3.20
+
+# Production server (systemd runs venv/bin/gunicorn)
+gunicorn==23.0.0
